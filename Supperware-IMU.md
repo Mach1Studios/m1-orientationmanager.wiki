@@ -53,7 +53,7 @@ The Supperware IMU is designed specifically for spatial audio applications and o
   aconnect -l
   ```
 
-### 3. M1 Orientation Manager Configuration
+### M1 Orientation Manager Configuration
 
 1. **Launch M1 Orientation Manager**
 2. **Device Selection**:
