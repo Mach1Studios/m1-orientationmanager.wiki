@@ -1,4 +1,3 @@
-@@ -0,0 +1,61 @@
 # M1 Orientation Manager - Supported IMU Devices
 
 Welcome to the M1 Orientation Manager Wiki! This documentation provides comprehensive setup and configuration instructions for all supported IMU devices.
@@ -15,8 +14,6 @@ The M1 Orientation Manager is an external orientation device manager and utility
 | [Supperware IMU](Supperware-IMU) | MIDI/USB | ✅ Stable | [Setup Guide](Supperware-IMU) |
 | [MetaWear/mBientLab IMUs](MetaWear-IMU) | BLE | ✅ Stable | [Setup Guide](MetaWear-IMU) |
 | [Waves Nx Tracker IMU](Waves-Nx-Tracker) | BLE | ✅ Stable | [Setup Guide](Waves-Nx-Tracker) |
-| [M1 IMU](M1-IMU) | Serial/USB | ✅ Stable | [Setup Guide](M1-IMU) |
-| [WitMotion IMUs](WitMotion-IMU) | Serial/USB | 🚧 Work in Progress | [Setup Guide](WitMotion-IMU) |
 
 ## Quick Start
 
@@ -60,4 +57,3 @@ We welcome contributions for new device support! Please feel free to open an iss
 ---
 
 *This documentation is for the M1 Orientation Manager project by [Mach1](https://www.mach1.tech/)*
-No newline at end of file
